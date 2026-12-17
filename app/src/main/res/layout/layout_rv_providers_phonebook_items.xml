@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_15sdp"
+    android:layout_marginVertical="@dimen/_10sdp"
+    android:outlineAmbientShadowColor="@color/app_blue"
+    android:outlineSpotShadowColor="@color/app_blue"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/_10sdp">
+    <LinearLayout
+        android:id="@+id/llItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:foreground="?selectableItemBackground"
+        android:orientation="horizontal"
+        android:weightSum="7">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="6">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivProviderPic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_10sdp"
+                android:layout_weight="4.2"
+                android:adjustViewBounds="true"
+                android:elevation="@dimen/_5sdp"
+                android:outlineAmbientShadowColor="@color/app_blue"
+                android:outlineSpotShadowColor="@color/app_blue"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_gray"
+                app:shapeAppearance="@style/RoundedSquare10" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_weight="1.8"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/tvPersonName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins"
+                    android:gravity="start"
+                    android:lines="1"
+                    android:ellipsize="end"
+                    android:text="Provider name"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/tvPersonPhone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/login_phone"
+                    android:drawablePadding="@dimen/_5sdp"
+                    android:fontFamily="@font/poppins"
+                    android:gravity="start|center_vertical"
+                    android:text="+91 0000000000"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_12sdp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:weightSum="4"
+                    android:orientation="horizontal"
+                    android:layout_gravity="start"
+                    >
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_weight="1"
+                        android:outlineAmbientShadowColor="@color/transparent_color"
+                        android:outlineSpotShadowColor="@color/transparent_color"
+                        app:cardCornerRadius="@dimen/_50sdp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:padding="@dimen/_2sdp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_phone_call"
+                            app:shapeAppearance="@style/Circular" />
+                        <LinearLayout
+                            android:id="@+id/llVoiceCall"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="?selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="horizontal" />
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_weight="1"
+                        android:outlineAmbientShadowColor="@color/transparent_color"
+                        android:outlineSpotShadowColor="@color/transparent_color"
+                        app:cardCornerRadius="@dimen/_50sdp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:padding="@dimen/_2sdp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_voice_call"
+                            app:shapeAppearance="@style/Circular" />
+                        <LinearLayout
+                            android:id="@+id/llWifiCall"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="?selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="horizontal" />
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_weight="1"
+                        android:outlineAmbientShadowColor="@color/transparent_color"
+                        android:outlineSpotShadowColor="@color/transparent_color"
+                        app:cardCornerRadius="@dimen/_50sdp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:padding="@dimen/_2sdp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_chat"
+                            app:shapeAppearance="@style/Circular" />
+                        <LinearLayout
+                            android:id="@+id/llChat"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="?selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="horizontal" />
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:outlineAmbientShadowColor="@color/transparent_color"
+                        android:outlineSpotShadowColor="@color/transparent_color"
+                        app:cardCornerRadius="@dimen/_50sdp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:padding="@dimen/_2sdp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_whatsapp"
+                            app:shapeAppearance="@style/Circular" />
+                        <LinearLayout
+                            android:id="@+id/llWhatsApp"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="?selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="horizontal" />
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

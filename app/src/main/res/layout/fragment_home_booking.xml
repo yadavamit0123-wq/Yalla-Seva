@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.fragments.HomeBookingFragment">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        >
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tlMyRequestTabs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            app:tabPaddingStart="@dimen/_5sdp"
+            app:tabPaddingEnd="@dimen/_5sdp"
+            app:tabGravity="center"
+            android:clipToPadding="true"
+            app:tabTextAppearance="@style/MyTabLayoutTextAppearance"
+            app:tabIndicator="@drawable/bg_light_blue_all_cornered"
+            app:tabIndicatorColor="@color/sky_blue_fill_color"
+            app:tabIndicatorFullWidth="true"
+            app:tabIndicatorGravity="center"
+            app:tabIndicatorHeight="@dimen/_40sdp"
+            app:tabSelectedTextColor="@color/black"
+            app:tabTextColor="@color/app_blue" />
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/vpMyRequest"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
